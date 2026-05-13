@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-hidden="true">
+  <rect width="192" height="192" rx="40" fill="#2D0E6E"/>
+  <!-- 알람 벨 실루엣 -->
+  <path
+    fill="#FFFFFF"
+    d="M96 40c-24 0-44 20-44 44v36l-12 20h112l-12-20V84c0-24-20-44-44-44zm0 120c11 0 20-9 20-20H76c0 11 9 20 20 20z"
+  />
+  <circle cx="96" cy="84" r="8" fill="#2D0E6E"/>
+</svg>

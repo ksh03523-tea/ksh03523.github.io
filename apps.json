@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ileonangime",
+    "name": "일어난김에",
+    "description": "알람과 함께 설정한 주제의 뉴스를 AI 요약으로 확인하는 앱입니다.",
+    "packageId": "com.ileonangime.app",
+    "icon": "icons/ileonangime.svg"
+  }
+]
